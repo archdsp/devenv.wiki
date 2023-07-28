@@ -47,9 +47,15 @@ $env:Path += $env:ProgramFiles + "\Git\usr\bin"
 ```ps1
 Set-PSReadLineOption -ShowToolTips -EditMode Emacs
 
+$EMACS=$env:ProgramFiles + "\Emacs\emacs-28.2\bin;"
+$VIM=$env:ProgramFiles + "\Vim\vim90;"
+$GIT=$env:ProgramFiles + "\Git\usr\bin;"
+$GPG=${env:ProgramFiles(x86)} + "\GnuPG\bin;"
 
-$env:Path += $env:ProgramFiles + "\Git\usr\bin"
-
+$env:Path += ";"
+$env:Path += $EMACS
+$env:Path += $VIM
+$env:Path += $GIT
 
 function prompt {
     "PS $(Get-Date) [$env:COMPUTERNAME] $(Get-Location) `n$ "
