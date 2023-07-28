@@ -16,13 +16,6 @@ function prompt {
     "PS $(Get-Date) [$env:COMPUTERNAME] $(Get-Location) `n$ "
 }
 ```
-
-# FAQ
-Git already have gpg.exe so when 'cannot fild secret key' error comes up during on commit
-```sh
-git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
-```
-
 # Update
 ```ps1
 winget upgrade --scope user --uninstall-previous --all
@@ -67,4 +60,10 @@ function InstallPackages {
     winget install --scope user GnuPG.GnuPG
     winget install --scope user Keybase
 }
+```
+
+# FAQ
+Git already have gpg.exe so when 'cannot fild secret key' error comes up during on commit
+```sh
+git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```
