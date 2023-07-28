@@ -17,6 +17,12 @@ function prompt {
 }
 ```
 
+# FAQ
+Git already have gpg.exe so when 'cannot fild secret key' error comes up during on commit
+```sh
+git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
+```
+
 # Update
 ```ps1
 winget upgrade --scope user --uninstall-previous --all
