@@ -6,14 +6,15 @@
 
 # 1. Install termux and termux-x11
 1. Install termux from f-droid
-2. install termux-x11 from github
+2. install termux-x11 from github or `pkg install termux-x11-nightly
 
 ## Set up termux
 ```sh
 termux-setup-storage
 pkg update
-pkg install proot-distro pulseaudio
+pkg install x11-repo proot-distro pulseaudio virglrenderer-android
 ```
+
 ### Audio
 ```sh
 pulseaudio --start --load="module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymous=1" --exit-idle-time=-1
@@ -21,8 +22,11 @@ pacmd load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymou
 ```
 
 ### Display
+termux-x11 is a Xwayland server.
 ```sh
+pkg install termux-x11-nightly
 export DISPLAY=:0
+virgl_test_server_android &
 termux-x11 :0 &
 ```
 
@@ -48,9 +52,15 @@ Type below command on arch cli, then kde plasma will be appear on termux-x11
 ```sh
 plasma_session
 ```
+### Kill termux-x11
+```sh
+killall -9 termux-x11 Xwayland pulseaudio virgl_test_server_android
+```
+
 ![Screenshot_20230830_034920_TermuxX11](https://github.com/archdsp/devenv/assets/30990812/fd55e6ca-bb93-4d61-af46-615784e46895)
 
 # Reference
 
 ## In termux
 * [How to install Arch Linux ARM on Android phone (Termux Proot-distro)](https://ivonblog.com/en-us/posts/termux-proot-distro-archlinux/)
+* [How to use Termux X11 - The X server on Android phone](https://ivonblog.com/en-us/posts/termux-x11/)
