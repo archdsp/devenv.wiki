@@ -23,12 +23,13 @@ pacmd load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymou
 
 ### Display
 termux-x11 is a Xwayland server.
+
 ![Architecture of linux gui](https://i.stack.imgur.com/LZGBJ.png)
 ```sh
 pkg install termux-x11-nightly
 export DISPLAY=:0
 virgl_test_server_android &
-termux-x11 :0 &
+termux-x11 :0 & 
 ```
 
 ### Login distro
@@ -52,6 +53,11 @@ PULSE_SERVER=tcp:127.0.0.1
 Type below command on arch cli, then kde plasma will be appear on termux-x11
 ```sh
 plasma_session
+```
+
+#### After install window manager session, 
+```sh
+termux-x11 :0 -xstartup "dbus-launch --exit-with-session plasma_session"
 ```
 ### Kill termux-x11
 ```sh
