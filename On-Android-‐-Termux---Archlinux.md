@@ -23,6 +23,7 @@ pacmd load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymou
 
 ### Display
 termux-x11 is a Xwayland server.
+![Architecture of linux gui](https://i.stack.imgur.com/LZGBJ.png)
 ```sh
 pkg install termux-x11-nightly
 export DISPLAY=:0
