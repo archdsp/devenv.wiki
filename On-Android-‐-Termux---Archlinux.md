@@ -34,7 +34,7 @@ termux-x11 :0 &
 
 ### Login distro
 ```sh
-proot-distro login archlinux --user user --shared-tmp
+proot-distro login archlinux --user dsparch --shared-tmp
 ```
 
 ## In Arch
