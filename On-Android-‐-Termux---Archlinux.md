@@ -66,6 +66,15 @@ killall -9 termux-x11 Xwayland pulseaudio virgl_test_server_android
 
 ![Screenshot_20230830_034920_TermuxX11](https://github.com/archdsp/devenv/assets/30990812/fd55e6ca-bb93-4d61-af46-615784e46895)
 
+## Note
+Sometime KDE GUI broke. like
+* Not showing title bar
+* display cutout
+
+**Kill background temux and termux-x11**
+1. Kill background termux and termux-x11 on android.
+2. relaunch
+
 # Reference
 
 ## In termux
