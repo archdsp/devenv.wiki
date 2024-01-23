@@ -18,3 +18,10 @@ gpgconf --kill gpg-agent
 ```sh
 gpg-connect-agent "keyinfo --ssh-list" /bye
 ```
+### `ssh-add -L` or `ssh -T` shows `error fetching identities: agent refused operation`
+1. Make ssh key via keygen.
+2. Use ssh-add to add the generated key.
+3. Enter the GPG Agent Pinentry
+4. Remove keygrip in sshcontrol file.
+5. Check ssh-add show `The agent has no identities.`
+6. Add keygrip and test.
