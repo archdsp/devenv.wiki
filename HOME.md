@@ -1,8 +1,11 @@
 # jisu | macOS · Ubuntu
 
-[설치와 관리](Jisu) · [설치 영상](https://archdsp.github.io/devenv/jisu-demo.mp4) · [릴리스](https://github.com/archdsp/devenv/releases)
+[설치와 관리](JISU) · [설치 영상](https://archdsp.github.io/devenv/jisu-demo.mp4) · [릴리스](https://github.com/archdsp/devenv/releases)
 
 처음에는 `jisu setup`, 평소에는 `jisu --tui` 또는 `jisu-status`를 실행하세요.
+
+0.3.0부터 `cha suyeon`으로 설정하면 `suyeon`, `suyeon-status`, `scat`을 추천합니다.
+[개인·회사 Git 분리](https://archdsp.github.io/devenv/docs/#profiles)와 [날짜·계정별 명령 기록](https://archdsp.github.io/devenv/docs/#history)을 확인하세요.
 
 # GPG Setting
 ## export ssh format key
