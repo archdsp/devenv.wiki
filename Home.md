@@ -1,3 +1,9 @@
+# jisu | macOS · Ubuntu
+
+[설치와 관리](Jisu) · [설치 영상](https://archdsp.github.io/devenv/jisu-demo.mp4) · [릴리스](https://github.com/archdsp/devenv/releases)
+
+처음에는 `jisu setup`, 평소에는 `jisu --tui` 또는 `jisu-status`를 실행하세요.
+
 # GPG Setting
 ## export ssh format key
 ```sh
