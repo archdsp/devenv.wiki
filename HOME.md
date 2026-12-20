@@ -1,5 +1,7 @@
 # jisu | macOS · Ubuntu
 
+0.4.0: [방향키·Space 선택 설치와 삭제](https://archdsp.github.io/devenv/docs/#packages), 기존 설정 부분 변경과 14일 업데이트 안내를 지원합니다.
+
 [설치와 관리](JISU) · [설치 영상](https://archdsp.github.io/devenv/jisu-demo.mp4) · [릴리스](https://github.com/archdsp/devenv/releases)
 
 처음에는 `jisu setup`, 평소에는 `jisu --tui` 또는 `jisu-status`를 실행하세요.
